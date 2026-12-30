@@ -1,0 +1,19 @@
+compiler=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+cflags=-std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+libm_linked=0
+FMA=0
+-O0 == -O2 == UBSan (cert sha256=ecc946bd08abf1c11d26a8690f6dd5f229c259142be685df2b83c741fed0fde0)
+-O0 == -O2 == UBSan (sabotage sha256=8ebe87a287e9cfcda5c736df425ebceb9cc0f4c3b5e7e8a9c90e1cc536f3363d)
+PASS[nominal]: Theorem 3 & Theorem 4 certified (outward binary64 intervals, N=81)
+  E=-64/5 : F=[0x1.4b5b44ec1bfffp-2, 0x1.4b5b44ee4ef01p-2] diag1=[0x1.3ec3b08be5437p+1, 0x1.3ec3b08be5b65p+1] tail_max=0x1.adc49a43c756bp-117
+  E=-10   : F=[-0x1.91fc109244b85p+3, -0x1.91fc10923767bp+3] diag1=[0x1.1468c8a9d7f31p+1, 0x1.1468c8a9d850fp+1] tail_max=0x1.a0acbdaf49f3dp-118
+  E=-13/10: F=[0x1.d820bdcceab3fp-3, 0x1.d820bdcef0d81p-3] diag1=[0x1.e3d3d9127e335p-1, 0x1.e3d3d9127f87fp-1] tail_max=0x1.4238d116993cp-121
+  free(D,-13/20): Gamma(0).lo=0x1.7b480cb41875bp+3 (> 11.85), Gamma''(0)=[0x1.b221a4faf6a4fp-12, 0x1.b222e5b989db1p-12]
+  free(D,-1/2):   Gamma''(0)=[-0x1.482086a7605c7p-7, -0x1.48207cd948acdp-7]
+  free(N,-1/2):   E2''=[-0x1.2222222222485p-3, -0x1.2222222221f7p-3], Gamma''(0)=[-0x1.1a6ecb745e563p-3, -0x1.1a6ecad8ba78bp-3]
+SELFTEST PASS: unsabotaged control accepted (rc=0)
+SELFTEST PASS: sabotaged mutant sabotage_tilt_t5 rejected (rc=1)
+SELFTEST PASS: sabotaged mutant sabotage_trunc_N12 rejected (rc=1)
+SELFTEST PASS: sabotaged mutant sabotage_jet_sign rejected (rc=1)
+SELFTEST PASS: sabotaged mutant sabotage_odd_bracket rejected (rc=1)
+SELFTEST ALL PASS (1 control + 4 sabotaged mutants)

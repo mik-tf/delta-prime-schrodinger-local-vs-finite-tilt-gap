@@ -1,0 +1,65 @@
+==========================================================
+ASYMPTOTICS, EVEN CONVEXITY & SHOOTING CURVE VERIFICATION
+==========================================================
+
+[1] Theorem 1: Even convex potential comparison Gamma(V) > Gamma(0):
+  bc=D beta=-2.50 V=4*x^2         : Gamma(0)= 1.89088, Gamma(V)= 1.98512, diff=+0.094242
+  bc=D beta=-2.50 V=3*|x|         : Gamma(0)= 1.89088, Gamma(V)= 2.00107, diff=+0.110190
+  bc=D beta=-2.50 V=5*(cosh(x)-1) : Gamma(0)= 1.89088, Gamma(V)= 1.95255, diff=+0.061673
+  bc=D beta=-0.65 V=4*x^2         : Gamma(0)=11.85220, Gamma(V)=12.18423, diff=+0.332031
+  bc=D beta=-0.65 V=3*|x|         : Gamma(0)=11.85220, Gamma(V)=12.27226, diff=+0.420066
+  bc=D beta=-0.65 V=5*(cosh(x)-1) : Gamma(0)=11.85220, Gamma(V)=12.06935, diff=+0.217154
+  bc=D beta=-0.30 V=4*x^2         : Gamma(0)=46.90319, Gamma(V)=47.36297, diff=+0.459780
+  bc=D beta=-0.30 V=3*|x|         : Gamma(0)=46.90319, Gamma(V)=47.55250, diff=+0.649310
+  bc=D beta=-0.30 V=5*(cosh(x)-1) : Gamma(0)=46.90319, Gamma(V)=47.20260, diff=+0.299411
+  bc=D beta=+0.40 V=4*x^2         : Gamma(0)= 4.57471, Gamma(V)= 4.91755, diff=+0.342844
+  bc=D beta=+0.40 V=3*|x|         : Gamma(0)= 4.57471, Gamma(V)= 4.94167, diff=+0.366964
+  bc=D beta=+0.40 V=5*(cosh(x)-1) : Gamma(0)= 4.57471, Gamma(V)= 4.79799, diff=+0.223277
+  bc=D beta=+1.50 V=4*x^2         : Gamma(0)= 2.06991, Gamma(V)= 2.20416, diff=+0.134250
+  bc=D beta=+1.50 V=3*|x|         : Gamma(0)= 2.06991, Gamma(V)= 2.21942, diff=+0.149510
+  bc=D beta=+1.50 V=5*(cosh(x)-1) : Gamma(0)= 2.06991, Gamma(V)= 2.15756, diff=+0.087650
+  bc=N beta=-2.50 V=4*x^2         : Gamma(0)= 1.06589, Gamma(V)= 1.35290, diff=+0.287012
+  bc=N beta=-2.50 V=3*|x|         : Gamma(0)= 1.06589, Gamma(V)= 1.31143, diff=+0.245538
+  bc=N beta=-2.50 V=5*(cosh(x)-1) : Gamma(0)= 1.06589, Gamma(V)= 1.25908, diff=+0.193194
+  bc=N beta=-0.65 V=4*x^2         : Gamma(0)= 9.54585, Gamma(V)=10.53115, diff=+0.985305
+  bc=N beta=-0.65 V=3*|x|         : Gamma(0)= 9.54585, Gamma(V)=10.47624, diff=+0.930387
+  bc=N beta=-0.65 V=5*(cosh(x)-1) : Gamma(0)= 9.54585, Gamma(V)=10.22044, diff=+0.674595
+  bc=N beta=-0.30 V=4*x^2         : Gamma(0)=44.43634, Gamma(V)=45.59498, diff=+1.158646
+  bc=N beta=-0.30 V=3*|x|         : Gamma(0)=44.43634, Gamma(V)=45.63733, diff=+1.200990
+  bc=N beta=-0.30 V=5*(cosh(x)-1) : Gamma(0)=44.43634, Gamma(V)=45.22535, diff=+0.789009
+  bc=N beta=+0.40 V=4*x^2         : Gamma(0)= 1.72618, Gamma(V)= 2.35474, diff=+0.628555
+  bc=N beta=+0.40 V=3*|x|         : Gamma(0)= 1.72618, Gamma(V)= 2.21307, diff=+0.486890
+  bc=N beta=+0.40 V=5*(cosh(x)-1) : Gamma(0)= 1.72618, Gamma(V)= 2.13534, diff=+0.409160
+  bc=N beta=+1.50 V=4*x^2         : Gamma(0)= 0.90470, Gamma(V)= 1.21834, diff=+0.313643
+  bc=N beta=+1.50 V=3*|x|         : Gamma(0)= 0.90470, Gamma(V)= 1.15649, diff=+0.251788
+  bc=N beta=+1.50 V=5*(cosh(x)-1) : Gamma(0)= 0.90470, Gamma(V)= 1.11081, diff=+0.206112
+
+[2] Theorem 2: Large-tilt Airy asymptotics Gamma(t*x) / t^(2/3):
+  Exact Airy gap constants: c_D = a_2 - a_1 = 1.74984203, c_N = a'_2 - a'_1 = 2.22940461
+  bc=D beta=-0.65 t=   500: Gamma/t^(2/3)=1.750003 (lim=1.749842), rem=+0.0101
+  bc=D beta=-0.65 t=  2000: Gamma/t^(2/3)=1.750282 (lim=1.749842), rem=+0.0698
+  bc=D beta=-0.65 t=  8000: Gamma/t^(2/3)=1.750950 (lim=1.749842), rem=+0.4430
+  bc=D beta=+1.00 t=   500: Gamma/t^(2/3)=1.750007 (lim=1.749842), rem=+0.0104
+  bc=D beta=+1.00 t=  2000: Gamma/t^(2/3)=1.750282 (lim=1.749842), rem=+0.0698
+  bc=D beta=+1.00 t=  8000: Gamma/t^(2/3)=1.750950 (lim=1.749842), rem=+0.4430
+  bc=N beta=-0.65 t=   500: Gamma/t^(2/3)=2.229541 (lim=2.229405), rem=+0.0086
+  bc=N beta=-0.65 t=  2000: Gamma/t^(2/3)=2.229750 (lim=2.229405), rem=+0.0549
+  bc=N beta=-0.65 t=  8000: Gamma/t^(2/3)=2.230275 (lim=2.229405), rem=+0.3484
+  bc=N beta=+1.00 t=   500: Gamma/t^(2/3)=2.229542 (lim=2.229405), rem=+0.0086
+  bc=N beta=+1.00 t=  2000: Gamma/t^(2/3)=2.229750 (lim=2.229405), rem=+0.0549
+  bc=N beta=+1.00 t=  8000: Gamma/t^(2/3)=2.230275 (lim=2.229405), rem=+0.3484
+
+[3] Shooting curve Gamma(t) at beta = -13/20, D across t = 0..120:
+  t=  0.0: E1=  -9.385144, E2=  2.467401, Gamma= 11.852545
+  t=  1.0: E1=  -9.388539, E2=  2.464211, Gamma= 11.852750
+  t=  5.0: E1=  -9.470230, E2=  2.386237, Gamma= 11.856467
+  t= 10.0: E1=  -9.728178, E2=  2.125510, Gamma= 11.853688
+  t= 15.0: E1= -10.167523, E2=  1.638267, Gamma= 11.805790
+  t= 20.0: E1= -10.803759, E2=  0.869796, Gamma= 11.673556
+  t= 30.0: E1= -12.766211, E2= -1.500501, Gamma= 11.265710
+  t= 45.0: E1= -17.808975, E2= -5.759576, Gamma= 12.049399
+  t= 60.0: E1= -25.162214, E2= -9.494386, Gamma= 15.667828
+  t= 90.0: E1= -43.249481, E2=-16.673528, Gamma= 26.575952
+  t=120.0: E1= -63.169515, E2=-25.589728, Gamma= 37.579787
+
+ALL PASS

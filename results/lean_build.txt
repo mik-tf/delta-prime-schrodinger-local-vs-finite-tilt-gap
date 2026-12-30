@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+⚠ [18250/18252] Replayed DeltaPrimeGap
+warning: DeltaPrimeGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18252] Ran DeltaPrimeGap:irArts
+warning: DeltaPrimeGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+'DeltaPrimeGap.trace_matrix_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaPrimeGap.trace_matrix_neg_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaPrimeGap.even_convex_half_nondec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaPrimeGap.jet_curvature_cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaPrimeGap.evalF_tail_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaPrimeGap.recurrence_F_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker_exit=0

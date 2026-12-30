@@ -1,0 +1,30 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Local Convex Stability versus Finite-Tilt Fundamental Gap Loss for the One-Dimensional delta'-Interaction Schrodinger Operator
+Date: 2026-12-30
+Status: PASS
+
+1. Operator definition, quadratic form, and spectral simplicity (Section 2):
+   - Coupling parameter beta != 0: at beta = 0, T_0 = I gives continuous (u, u') (the smooth Laplacian without a point jump), whereas unconstrained jump / Neumann decoupling corresponds to the singular limit 1/beta -> 0 (|beta| -> infinity). For beta != 0, trace interpolation |f(0)|^2 <= eps ||f'||^2 + (1/eps + 1) ||f||^2 guarantees infinitesimal form boundedness of |(1/beta)|u(0^+) - u(0^-)|^2| regardless of the sign of beta.
+   - Outer boundary conditions: both Dirichlet (u(+-1) = 0) and Neumann (no trace restriction on H^1_{pw}) yield compact resolvent and simple eigenvalues via the unit-determinant delta' transfer matrix ((1, beta), (0, 1)).
+   - Sign of beta and ground-state parity: for beta > 0, lambda_1 is even and lambda_2 is odd; for beta < 0, lambda_1 is odd and lambda_2 is even. In D, lambda_1(0) < 0 holds for -2 < beta < 0, lambda_1(0) = 0 at beta = -2, and lambda_1(0) > 0 for beta < -2; in N, lambda_1(0) < 0 for all beta < 0. Strict rank-one interlacing holds everywhere since no nontrivial solution satisfies u(0) = u'(0) = 0.
+
+2. Theorem 1 (All even convex potentials are safe):
+   - Constant potentials: V = const yields equality Gamma(V; beta) = Gamma(0; beta); non-constant continuous even convex V yields strict inequality Gamma(V; beta) > Gamma(0; beta) because V(x) - (E_V - E_0) changes sign on (0, 1) and cannot vanish identically.
+   - Non-smooth convex corners (e.g. V(x) = |x|): covered because continuity and convexity on [-1, 1] imply nondecreasing behavior on [0, 1] without requiring C^1 regularity.
+   - Endpoint x = 1 under Dirichlet BCs: w/u extends continuously to x = 1 with limit w'(1)/u'(1) > 0 since u'(1) < 0 and w'(1) < 0 by Hopf/Sturm simplicity.
+   - Coupling homotopy at alpha = 0: alpha -> mu_1^R(alpha; V) is analytic on R with mu_1^R(0; V) = mu_1^N(V) and derivative u_{alpha, V}(0)^2; integrates smoothly over [0, 2/beta] (beta > 0) and [2/beta, 0] (beta < 0).
+
+3. Theorem 2 (Large-tilt Airy asymptotics, V_t(x) = t(x + 1)):
+   - Negative coupling beta < 0: the negative jump form (1/beta)|u(0^+) - u(0^-)|^2 is controlled on the IMS interior-cutoff region near x = 0 where t(x + 1) >= t/2, giving -C(beta) + t/2 >> t^(2/3) for large t, preventing spurious negative-energy localization at x = 0.
+   - Positive coupling beta > 0: dropping (1/beta)|u(0^+) - u(0^-)|^2 >= 0 gives a direct decoupled lower bound.
+   - Outer BC distinction: c_D = a_2 - a_1 (Ai zeros) vs c_N = a'_2 - a'_1 (Ai' zeros), both strictly positive; non-zero t^(2/3) growth holds for all fixed beta != 0.
+
+4. Theorem 3 (Local criterion failure at beta = -13/20, D):
+   - Shift invariance: shifting V_{30}(x) = 30(x + 1) to V(x) = 30 x subtracts 30 from every eigenvalue and leaves Gamma invariant.
+   - Nodal exclusion at E = -64/5 and E = -10: on (-1, 0), V(x) - E >= -17.2 (at E = -64/5) and >= -20 (at E = -10); Dirichlet Poincare gives 2 pi / sqrt(20) > 6 / sqrt(20) > 1, excluding two interior zeros, while A_- > 0 excludes a single interior zero.
+   - Tail truncation and contraction: at N = 81, (|+-30 - E| + 30)/(82*81) < 1/80 and tailMax81 < 2e-35 across all three energies E in {-64/5, -10, -13/10}; fTailMargin < 10^-31 while |F| > 0.23.
+   - Interval jet bracket width: free odd bracket width 10^-8 and free even bracket width 10^-8 are propagated rigorously in both Fraction and zero-libm binary64 interval arithmetic, plus Cauchy polydisk tail bounds on |s| <= 1, |eps| <= 1.
+
+5. Theorem 4 (Certified local failure witnesses at beta = -1/2):
+   - Boundary E_2(0) = 0 (Neumann): Dalgarno-Lewis ODE -w'' = -x with w'(1) = 0, w(0) = (beta/2) w'(0) yields exact polynomial w(x) = x^3/6 - x/2 - beta/4 and E_2''(0) = -4/15 - beta/4 = -17/120 at beta = -1/2, matched to 10^-25 by the degree-81 rational jet.
+   - Scope honesty: root uniqueness of local curvature sign changes and global convex safety outside even potentials are not claimed.

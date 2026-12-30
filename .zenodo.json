@@ -1,0 +1,32 @@
+{
+  "title": "Local Convex Stability versus Finite-Tilt Fundamental Gap Loss for the One-Dimensional delta'-Interaction Schrödinger Operator",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/delta-prime-schrodinger-local-vs-finite-tilt-gap",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We study the fundamental spectral gap Gamma(V; beta) = lambda_2(V; beta) - lambda_1(V; beta) of the one-dimensional Schrodinger operator H_{beta,V} = -d^2/dx^2 + V(x) on L^2(-1,1) with a delta'-interface at the origin (u'(0^+) = u'(0^-), u(0^+) - u(0^-) = beta u'(0), beta != 0) under Dirichlet (D) or Neumann (N) outer boundary conditions. First, for every nonzero beta and every continuous even convex potential V, parity splitting and Wronskian monotonicity along a Robin coupling homotopy prove Gamma(V; beta) &gt;= Gamma(0; beta), with strict inequality whenever V is non-constant. Second, for fixed nonzero beta and affine tilts V_t(x) = t(x+1), localization at the left endpoint gives the Airy asymptotic law Gamma(V_t; beta) = c_BC t^(2/3) + O(1) as t -&gt; infinity. Third, despite this large-tilt recovery, the local second-derivative criterion Gamma''(0) &gt; 0 fails globally under Dirichlet boundary conditions: at beta = -13/20 (D), exact rational jet propagation yields Gamma''(0) in (0.00041401, 0.00041403) &gt; 0, whereas a degree-81 outward Taylor recurrence and 2x2 trace-matrix inertia certify lambda_1(30x) in (-64/5, -10) and lambda_2(30x) in (-10, -13/10) for the shifted tilt 30x = V_{30}(x) - 30, so Gamma(V_{30}; -13/20) &lt; 23/2 = 11.5 &lt; 11.85 &lt; Gamma(0; -13/20). Fourth, exact rational jets certify local gap failure at beta = -1/2 for both D and N. Trace-matrix Schur inequalities, degree-81 rational recurrence signs with Cauchy tail bounds, even convex monotonicity, and conditional jet comparisons are formalised in Lean 4 and cross-checked with exact rational Python scripts and a zero-libm C99 interval certifier.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "fundamental gap",
+    "delta-prime interaction",
+    "Schrodinger operator",
+    "convex potential",
+    "Sturm-Liouville theory",
+    "Lean 4",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}
