@@ -3,7 +3,7 @@ title: "Local Convex Stability versus Finite-Tilt Fundamental Gap Loss for the O
 pdftitle: "Local Convex Stability versus Finite-Tilt Fundamental Gap Loss for the One-Dimensional delta'-Interaction Schrödinger Operator"
 description: "Every non-constant even convex potential strictly increases the fundamental gap of the 1D delta'-interaction Schrödinger operator for all nonzero couplings, and large affine tilts force Airy-scale growth. Yet at Dirichlet coupling -13/20, the local second derivative is positive while a finite tilt of amplitude 30 drops the gap below its free value."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -30,7 +30,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 47E05, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822599](https://doi.org/10.5281/zenodo.25822599). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -368,7 +368,7 @@ For one-dimensional Schrödinger operators with a $\delta'$-interface, parity sy
 
 This archive contains the Lean 4 formalization in `lean/`, the C99 and Python verification scripts in `code/`, archived outputs in `results/`, publication figures in `figures/`, and a plain-language companion introduction in `intro/`. The Python scripts require Python 3 with NumPy, SymPy, mpmath, and Matplotlib. `make check` runs the Python suite, `make c99` runs the zero-libm C99 certifier, `make figures` redraws the figures, and `make lean` builds the Lean project and runs `AxiomsCheck.lean` (`leanchecker DeltaPrimeGap` can also be run directly where installed).
 
-The code and data are archived at https://github.com/mik-tf/delta-prime-schrodinger-local-vs-finite-tilt-gap; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/delta-prime-schrodinger-local-vs-finite-tilt-gap (DOI: 10.5281/zenodo.25822599).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

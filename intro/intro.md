@@ -2,7 +2,7 @@
 title: "When a small push lies: spectral gaps across a jump"
 description: "A plain-language introduction to the paper: pushing a quantum wire gently can widen the gap between its two lowest tones, even when a stronger push narrows it."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "When a small push lies"
 
 **Keywords.** Fundamental gap; point interactions; quantum wire; vibrating string; local stability; finite-tilt dip.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822599](https://doi.org/10.5281/zenodo.25822599). This text is licensed under CC BY 4.0.*
 
 # The gap between the two lowest tones {#sec.tones}
 

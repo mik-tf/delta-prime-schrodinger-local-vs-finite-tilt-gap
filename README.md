@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822599](https://doi.org/10.5281/zenodo.25822599))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822599.svg)](https://doi.org/10.5281/zenodo.25822599)
 
 We study the fundamental spectral gap $\Gamma(V;\beta)=\lambda_2(V;\beta)-\lambda_1(V;\beta)$ of the one-dimensional Schrödinger operator $H_{\beta,V}=-d^2/dx^2+V(x)$ on $L^2(-1,1)$ with a $\delta'$-interface at the origin ($u'(0^+)=u'(0^-)$, $u(0^+)-u(0^-)=\beta u'(0)$, $\beta\neq 0$) under Dirichlet (`D`) or Neumann (`N`) outer boundary conditions.
 
@@ -43,7 +45,7 @@ The implementation module `lean/DeltaPrimeGap.lean` and verification script `lea
 
 ## Cite as
 
-Michaël Perreault, *Local Convex Stability versus Finite-Tilt Fundamental Gap Loss for the One-Dimensional delta'-Interaction Schrödinger Operator*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Local Convex Stability versus Finite-Tilt Fundamental Gap Loss for the One-Dimensional delta'-Interaction Schrödinger Operator*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
